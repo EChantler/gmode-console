@@ -1,0 +1,20 @@
+[package]
+name = "gmode-demo-raylib"
+description = "gmode's raylib demo game: a small dodging game on gmode-raylib, to try gmode with raylib without a game of your own."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+gmode-raylib = { path = "../gmode-raylib" }
+raylib = "5.5.1"
+serde.workspace = true
+serde_json.workspace = true
+
+[package.metadata.gmode]
+# the supervisor is part of what a demo build stands for: its changes bump the shared version too
+watch = ["crates/gmode-console"]
+prompt = "The game is gmode-demo-raylib (crates/gmode-demo-raylib): Rock Dodge, where the ship at the bottom moves left and right (arrows/A/D) to dodge falling rocks; Space restarts after the last life. src/main.rs is the main loop; `Game` in src/game.rs holds everything that survives a restart (score, best score, lives, ship and rocks) and draws the frame with raylib's immediate-mode calls."

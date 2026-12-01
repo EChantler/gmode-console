@@ -1,0 +1,25 @@
+[
+  {
+    "id": "demo-2f0",
+    "title": "Gems sparkle when they spawn",
+    "description": "Each gem plays a short sparkle when it appears, so the player notices new ones.",
+    "design": "A particle burst of 8 sprites over 0.3 s, drawn under the gem.",
+    "acceptance_criteria": "- New gems sparkle once\n- Sparkles don't survive a restart",
+    "notes": "Keep it cheap: no allocations per frame.",
+    "status": "in_progress",
+    "priority": 1,
+    "issue_type": "feature",
+    "assignee": "tester",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:49Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:52Z",
+    "started_at": "2026-11-26T00:07:52Z",
+    "lease_expires_at": "2026-11-26T00:12:52Z",
+    "heartbeat_at": "2026-11-26T00:07:52Z",
+    "dependent_count": 0,
+    "dependency_count": 0,
+    "comment_count": 0,
+    "revision": "-1001345535270540441"
+  }
+]

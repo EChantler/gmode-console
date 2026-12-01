@@ -1,0 +1,13 @@
+[package]
+name = "gmode-client"
+description = "The engine-free half of a gmode console: the connection to gmode, the console's view model and actions, and text helpers. Engine adapters (gmode-raylib, gmode-bevy) draw it."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+gmode-protocol.workspace = true
+serde.workspace = true
+serde_json.workspace = true

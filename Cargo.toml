@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/gmode-protocol",
+    "crates/gmode-console",
+    "crates/gmode-client",
+    "crates/gmode-raylib",
+    "crates/gmode-bevy",
+    "crates/gmode-demo",
+    "crates/gmode-demo-raylib",
+]
+# `cargo build` / `cargo test` without `--workspace` skip the Bevy adapter and the Bevy demo, whose first build
+# compiles Bevy (minutes). The raylib demo is cheap (raylib is built for gmode-raylib anyway), so it is in.
+default-members = [
+    "crates/gmode-protocol",
+    "crates/gmode-console",
+    "crates/gmode-client",
+    "crates/gmode-raylib",
+    "crates/gmode-demo-raylib",
+]
+
+# Two demos have a [package.metadata.gmode] table, so say which one a bare `gmode` runs; `gmode -p <name>` overrides.
+[workspace.metadata.gmode]
+package = "gmode-demo"
+
+[workspace.package]
+edition = "2024"
+version = "0.2.0"
+license = "MIT"
+repository = "https://github.com/EChantler/gmode-console"
+authors = ["EChantler"]
+
+[workspace.dependencies]
+gmode-protocol = { path = "crates/gmode-protocol", version = "0.2.0" }
+gmode-client = { path = "crates/gmode-client", version = "0.2.0" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+# file:line in backtraces, but no full debug info for Bevy's crates (most of target/)
+debug = "line-tables-only"

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "demo-bjf",
+    "title": "Streak milestones",
+    "description": "Celebrate streaks of 10, 25 and 50.",
+    "status": "open",
+    "priority": 1,
+    "issue_type": "feature",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:50Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:50Z",
+    "dependencies": [
+      {
+        "id": "demo-09e",
+        "title": "Score counter wobbles on a streak",
+        "status": "open",
+        "priority": 2,
+        "issue_type": "task",
+        "created_at": "0001-01-01T00:00:00Z",
+        "updated_at": "0001-01-01T00:00:00Z",
+        "dependency_type": "blocks"
+      }
+    ],
+    "dependent_count": 0,
+    "dependency_count": 1,
+    "comment_count": 0,
+    "revision": "264274660462618052"
+  }
+]

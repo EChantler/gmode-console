@@ -1,0 +1,30 @@
+[
+  {
+    "id": "demo-09e",
+    "title": "Score counter wobbles on a streak",
+    "description": "Wobble the score text while the streak is 5 or more.",
+    "status": "open",
+    "priority": 2,
+    "issue_type": "task",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:49Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:49Z",
+    "dependents": [
+      {
+        "id": "demo-bjf",
+        "title": "Streak milestones",
+        "status": "open",
+        "priority": 1,
+        "issue_type": "feature",
+        "created_at": "0001-01-01T00:00:00Z",
+        "updated_at": "0001-01-01T00:00:00Z",
+        "dependency_type": "blocks"
+      }
+    ],
+    "dependent_count": 1,
+    "dependency_count": 0,
+    "comment_count": 0,
+    "revision": "7996529309269885783"
+  }
+]

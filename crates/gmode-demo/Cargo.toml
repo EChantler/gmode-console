@@ -1,0 +1,20 @@
+[package]
+name = "gmode-demo"
+description = "gmode's demo game: a small Bevy game on gmode-bevy, so `gmode` runs in gmode's own workspace and gmode can be developed with gmode."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+gmode-bevy = { path = "../gmode-bevy" }
+# No features of its own: gmode-bevy's set is all the demo uses (it draws with bevy_ui), so building it never
+# rebuilds Bevy with other features. A direct dependency all the same, for Bevy's derive macros.
+bevy = { version = "0.20.1", default-features = false }
+
+[package.metadata.gmode]
+# the supervisor is part of what a demo build stands for: its changes bump the shared version too
+watch = ["crates/gmode-console"]
+prompt = "The game is gmode-demo (crates/gmode-demo): steer the orb (arrows/WASD) to catch sparks. Its state is in src/state.rs; it draws with bevy_ui nodes (src/orb.rs, src/sparks.rs, src/hud.rs), as only gmode-bevy's Bevy features are on: no sprites or meshes."

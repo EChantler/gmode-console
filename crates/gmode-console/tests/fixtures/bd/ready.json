@@ -1,0 +1,32 @@
+[
+  {
+    "id": "demo-0u7",
+    "title": "Orb clips through the HUD",
+    "description": "The orb can move under the HUD strip at the top.",
+    "status": "open",
+    "priority": 0,
+    "issue_type": "bug",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:50Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:50Z",
+    "dependency_count": 0,
+    "dependent_count": 0,
+    "comment_count": 0
+  },
+  {
+    "id": "demo-09e",
+    "title": "Score counter wobbles on a streak",
+    "description": "Wobble the score text while the streak is 5 or more.",
+    "status": "open",
+    "priority": 2,
+    "issue_type": "task",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:49Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:49Z",
+    "dependency_count": 0,
+    "dependent_count": 1,
+    "comment_count": 0
+  }
+]

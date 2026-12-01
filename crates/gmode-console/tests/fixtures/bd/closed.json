@@ -1,0 +1,18 @@
+[
+  {
+    "id": "demo-4d6",
+    "title": "Pause screen",
+    "status": "closed",
+    "priority": 3,
+    "issue_type": "task",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:51Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:52Z",
+    "closed_at": "2026-11-26T00:07:52Z",
+    "close_reason": "Done in the overlay",
+    "dependency_count": 0,
+    "dependent_count": 0,
+    "comment_count": 0
+  }
+]

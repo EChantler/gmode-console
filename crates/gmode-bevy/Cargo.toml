@@ -1,0 +1,39 @@
+[package]
+name = "gmode-bevy"
+description = "The gmode console for Bevy games: one plugin, state that survives restarts, screenshots; on top of gmode-client."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+include = ["src/**", "examples/**", "Cargo.toml", "README.md", "gmode-prompt.md"]
+
+[dependencies]
+gmode-client.workspace = true
+serde.workspace = true
+# Only features `DefaultPlugins` already enables (bevy's default set), so adding gmode-bevy to a game that uses
+# bevy's defaults doesn't change, and so doesn't rebuild, the game's bevy.
+bevy = { version = "0.20.1", default-features = false, features = [
+    "std",
+    "multi_threaded",
+    "async_executor",
+    "bevy_asset",
+    "bevy_log",
+    "bevy_window",
+    "bevy_winit",
+    "x11",
+    "wayland",
+    "bevy_render",
+    "bevy_core_pipeline",
+    "bevy_camera",
+    "bevy_image",
+    "png",
+    "bevy_ui",
+    "bevy_ui_render",
+    "bevy_text",
+    "default_font",
+    "bevy_world_serialization",
+] }
+# The same features bevy's own `png` and `bevy_world_serialization` turn on, for the same reason.
+image = { version = "0.25.2", default-features = false, features = ["png"] }
+ron = { version = "0.12", default-features = false }

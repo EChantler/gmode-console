@@ -1,0 +1,4 @@
+The game draws with raylib (the `raylib` crate), and its console is `gmode_raylib::Console`. Keep the console's calls in the game's main loop as they are: `console.update(&mut rl)` before the game reads input (the game ignores the keyboard while it returns true), `console.quit_requested()`, and `console.draw(&mut d, &thread)` last in the frame.
+
+- A restart replaces the game's process, so state that must survive it is saved by the game itself: when `console.quit_requested()` turns true (and when the window closes) the game saves it, as JSON in `console.data_dir()` (`.gmode/` in the workspace root), calls `console.exit()` and returns; at startup it loads it again. Keep that state serde-compatible: add new fields with `#[serde(default)]` so the saved state still loads, and don't rename or retype existing fields.
+- The console uses raylib's default font, which draws ASCII only.

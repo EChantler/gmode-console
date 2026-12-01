@@ -1,0 +1,27 @@
+[package]
+name = "gmode-console"
+description = "Develop a running Rust game with Claude Code from a console inside it: the supervisor that runs Claude, builds the game and restarts it keeping its state."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "gmode"
+path = "src/main.rs"
+
+[dependencies]
+gmode-protocol.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "process", "sync", "time", "fs", "signal"] }
+uuid = { version = "1", features = ["v4"] }
+libc = "0.2"
+base64 = "0.22"
+clap = { version = "4", features = ["derive", "env"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+
+[dev-dependencies]
+toml = "1"

@@ -1,0 +1,12 @@
+[package]
+name = "gmode-protocol"
+description = "The messages between gmode and its clients: newline-delimited JSON over one local TCP socket."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

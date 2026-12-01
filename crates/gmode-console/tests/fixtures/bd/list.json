@@ -1,0 +1,87 @@
+[
+  {
+    "id": "demo-0u7",
+    "title": "Orb clips through the HUD",
+    "status": "open",
+    "priority": 0,
+    "issue_type": "bug",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:50Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:50Z",
+    "dependency_count": 0,
+    "dependent_count": 0,
+    "comment_count": 0
+  },
+  {
+    "id": "demo-bjf",
+    "title": "Streak milestones",
+    "status": "open",
+    "priority": 1,
+    "issue_type": "feature",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:50Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:50Z",
+    "dependencies": [
+      {
+        "issue_id": "demo-bjf",
+        "depends_on_id": "demo-09e",
+        "type": "blocks",
+        "created_at": "2026-11-26T00:07:50Z",
+        "created_by": "tester",
+        "metadata": "{}"
+      }
+    ],
+    "dependency_count": 1,
+    "dependent_count": 0,
+    "comment_count": 0
+  },
+  {
+    "id": "demo-2f0",
+    "title": "Gems sparkle when they spawn",
+    "status": "in_progress",
+    "priority": 1,
+    "issue_type": "feature",
+    "assignee": "tester",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:49Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:52Z",
+    "started_at": "2026-11-26T00:07:52Z",
+    "lease_expires_at": "2026-11-26T00:12:52Z",
+    "heartbeat_at": "2026-11-26T00:07:52Z",
+    "dependency_count": 0,
+    "dependent_count": 0,
+    "comment_count": 0
+  },
+  {
+    "id": "demo-09e",
+    "title": "Score counter wobbles on a streak",
+    "status": "open",
+    "priority": 2,
+    "issue_type": "task",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:49Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:49Z",
+    "dependency_count": 0,
+    "dependent_count": 1,
+    "comment_count": 0
+  },
+  {
+    "id": "demo-29t",
+    "title": "Sound effects",
+    "status": "deferred",
+    "priority": 4,
+    "issue_type": "chore",
+    "owner": "tester@example.com",
+    "created_at": "2026-11-26T00:07:51Z",
+    "created_by": "tester",
+    "updated_at": "2026-11-26T00:07:51Z",
+    "defer_until": "2026-12-26T00:07:51Z",
+    "dependency_count": 0,
+    "dependent_count": 0,
+    "comment_count": 0
+  }
+]

@@ -1,0 +1,26 @@
+[package]
+name = "{{name}}"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gmode-bevy = { path = "{{adapter}}" }
+# No features of its own: gmode-bevy's set is all the sample uses (it draws with bevy_ui), so building it never
+# rebuilds Bevy with other features. A direct dependency all the same, for Bevy's derive macros.
+bevy = { version = "0.20.1", default-features = false }
+
+[features]
+# `cargo run --features dev` links Bevy dynamically: faster rebuilds, not for shipping
+dev = ["bevy/dynamic_linking"]
+
+[package.metadata.gmode]
+prompt = "{{name}}: a Bevy game that started as gmode's Bevy sample (an orb that catches sparks). Its state is in src/state.rs; the sample draws with bevy_ui nodes (src/orb.rs, src/sparks.rs, src/hud.rs), as only gmode-bevy's Bevy features are on: no sprites or meshes unless the game turns those features on. The game has probably changed since the sample: read the sources before assuming."
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+# file:line in backtraces, but no full debug info for the engine and its dependencies (most of target/)
+debug = "line-tables-only"
+
